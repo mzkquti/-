@@ -1,0 +1,3 @@
+D:/Stp/library_app/build/CMakeFiles/library_app.dir
+D:/Stp/library_app/build/CMakeFiles/edit_cache.dir
+D:/Stp/library_app/build/CMakeFiles/rebuild_cache.dir

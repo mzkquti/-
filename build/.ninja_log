@@ -1,0 +1,7 @@
+# ninja log v7
+34	2510	8184551713930333	CMakeFiles/library_app.dir/src/service/library_service.cpp.obj	7cbd4bd45497eb8c
+16	2632	8184551713751627	CMakeFiles/library_app.dir/src/repository/author_repo.cpp.obj	fb225b5715e99d98
+25	2643	8184551713843130	CMakeFiles/library_app.dir/src/repository/book_repo.cpp.obj	83f5e5f8dc5ddaad
+7	3028	8184551713571696	CMakeFiles/library_app.dir/src/main.cpp.obj	51b94919d4c8d137
+43	3111	8184551714010864	CMakeFiles/library_app.dir/src/cli/menu.cpp.obj	dc8c0d4cb52287a
+3111	3427	8184551744681069	library_app.exe	8224007c22decb89
